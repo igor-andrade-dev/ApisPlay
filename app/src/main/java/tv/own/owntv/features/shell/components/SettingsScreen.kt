@@ -805,8 +805,8 @@ private fun Swatch(
     }
 }
 
-private const val GITHUB_REPO = "github.com/ahXN00/OwnTV"
-private const val TELEGRAM_LINK = "t.me/owntvplayer"
+private const val GITHUB_REPO = "github.com/igor-andrade-dev/ApisPlay"
+private const val TELEGRAM_LINK = "t.me/+STKIYkSxc9UxZWUx"
 
 /** About OwnTV: version, license, author and project link — all readable on screen (no TV browser). */
 @Composable
@@ -835,7 +835,7 @@ private fun AboutDialog(onDismiss: () -> Unit) {
                 textAlign = TextAlign.Center,
             )
             Spacer(Modifier.height(14.dp))
-            Text("© 2026 Ashiq Hasan · GPLv3 License", style = MaterialTheme.typography.bodyMedium, color = colors.onSurface)
+            Text("© 2026 ApisPlay", style = MaterialTheme.typography.bodyMedium, color = colors.onSurface)
             Spacer(Modifier.height(4.dp))
             Text(GITHUB_REPO, style = MaterialTheme.typography.bodyMedium, color = colors.primary)
             Spacer(Modifier.height(16.dp))
